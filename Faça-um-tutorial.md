@@ -1,0 +1,13 @@
+**Comentário:**<BR>
+Este Prompt demonstra como o AN-GPT cria um tutorial sobre um tema ou assunto considerando o nível de conhecimento. Opcionalmente pode-se definir o formato de saída da resposta do AN-GPT.
+
+**Modelo de Prompt:**<BR>
+Faça um breve tutorial sobre _{Coloque aqui qual assunto você quer o tutorial}_, explique os conceitos, fundamentos, detalhes as técnicas, dê 
+exemplos de aplicação prática, para pessoas com o nível de conhecimento _{Coloque aqui o nível do conteúdo: básico, intermediário, avançado}_, use uma linguagem simples e de fácil entendimento.
+
+**Exemplos de Uso do Prompt:**<BR>
+- Faça um breve tutorial sobre **Perspectivas de Análise de Negócio**, explique os conceitos, fundamentos, detalhes as técnicas, dê exemplos de aplicação prática, para pessoas com o nível de conhecimento **básico**, use uma linguagem simples e de fácil entendimento.
+
+
+**Opcional: Informe o formato de saída da resposta:**<BR>
+Podemos acrescentar no final do Prompt que o formato de saída da resposta deverá ser em PDF.
