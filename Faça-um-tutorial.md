@@ -1,4 +1,4 @@
-**Comentário:**<BR>
+**#Comentário:**<BR>
 Este Prompt demonstra como o AN-GPT cria um tutorial sobre um tema ou assunto considerando o nível de conhecimento. Opcionalmente pode-se definir o formato de saída da resposta do AN-GPT.
 
 **Modelo de Prompt:**<BR>
