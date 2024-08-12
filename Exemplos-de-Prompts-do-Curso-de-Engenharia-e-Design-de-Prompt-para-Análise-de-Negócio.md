@@ -72,7 +72,7 @@ Prompt 9 – Análise de Crédito (Contexto + Exemplo + Instrução)<BR>
 Contexto: <BR>
 O processo de Análise de Crédito geralmente envolve um encadeamento decisões (validações) para mitigar o risco de inadimplência.<BR>
 Exemplo: <BR>
-- Ao descrever um processo com encadeamento de decisões (validações) normalmente utilizamos uma árvore de decisão para representar tal encadeamento.<BR>
+'- Ao descrever um processo com encadeamento de decisões (validações) normalmente utilizamos uma árvore de decisão para representar tal encadeamento.<BR>
 Instrução:<BR>
 Fazer uma árvore de decisão para o processo de Análise de Crédito para representar a situação: o cliente deve ser adimplente, ter renda mensal maior que 10 mil reais e possuir um score de crédito acima de 900 pontos. Gerar a saída no formato tabela.<BR>
 <BR>
