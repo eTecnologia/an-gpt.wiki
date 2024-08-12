@@ -32,8 +32,8 @@ Prompt 6 -  Requisitos Funcionais e Não Funcionais (Contexto + Exemplos + Instr
 Contexto: <BR>
 Em uma empresa de desenvolvimento de produto de software para área de saúde é necessário ter a atenção especial aos requisitos do produto, pois, uma falha pode comprometer o atendimento, o agendamento e execução de exames e procedimentos e até o cancelamento de cirurgias.<BR>
 Exemplos: <BR>
-- Requisitos funcionais: São funcionalidades que o produto de software deve ter. Exemplos: Cadastro de Pacientes, Cadastro de Profissionais de Saúde; Agendamento de Exames e etc<BR>
-- Requisitos não funcionais: São requisitos de qualidade e restrições que o produto de software deve ter, eles representam o comportamento do produto. Exemplos: Segurança de acesso, facilidade de uso, tolerância as falhas, recuperabilidade etc<BR>
+'- Requisitos funcionais: São funcionalidades que o produto de software deve ter. Exemplos: Cadastro de Pacientes, Cadastro de Profissionais de Saúde; Agendamento de Exames e etc<BR>
+'- Requisitos não funcionais: São requisitos de qualidade e restrições que o produto de software deve ter, eles representam o comportamento do produto. Exemplos: Segurança de acesso, facilidade de uso, tolerância as falhas, recuperabilidade etc<BR>
 Instrução:<BR>
 Fazer uma lista de requisitos funcionais e não funcionais de produto de software para área de saúde.<BR>
 
@@ -42,19 +42,20 @@ Contexto: <BR>
 Elicitação de Requisitos é uma atividade de alta interação humana entre o pessoal de negócio e desenvolvedores mediada pelo Analista de Negócio com objetivo de  identificar, classificar e especificar as funcionalidades que serão implementadas na próxima release do produto.
 Nesta fase é natural que exista uma certa confusão entre  o que é necessidade e o que é desejo. Cabe ao Analista de Negócio facilitar a discussão junto as partes interessadas para chegar em um claro entendimento das necessidades reais que serão implementadas.<BR>
 Exemplos: <BR>
-- Identificamos como desejo algo que tem baixo valor de negócio, às vezes nulo, que atende somente uma pequena parcela dos usuários e tem baixa frequência de uso.<BR>
-- Identificamos como necessidade algo que tem alto valor de negócio – aquilo que é necessário para realizar uma transação de negócio  ou fluxo de valor, exemplo: do pedido a entrega de produtos (Order to Delivery), atende a maioria dos usuários e tem alta frequência de uso.<BR>
+'- Identificamos como desejo algo que tem baixo valor de negócio, às vezes nulo, que atende somente uma pequena parcela dos usuários e tem baixa frequência de uso.<BR>
+'- Identificamos como necessidade algo que tem alto valor de negócio – aquilo que é necessário para realizar uma transação de negócio  ou fluxo de valor, exemplo: do pedido a entrega de produtos (Order to Delivery), atende a maioria dos usuários e tem alta frequência de uso.<BR>
 Instrução:<BR>
 Criar um check-list para ajudar na identificação e classificação de necessidades e desejos no formato de lista <BR>
 
 <B>Técnicas: Few-Shot (Alguns Exemplos),  One-Shot (Um Exemplo) e Chain-of-thought (Cadeia de Pensamento)</B><BR>
+
 Prompt 8 – Gerenciamento das Partes interessadas (Contexto + Exemplos + Dados + Instruções)<BR>
 Contexto: <BR>
 Na implementação de uma nova solução o Gerenciamento das Partes interessadas é importante, ele abrange a identificação, classificação e análise das partes interessadas. E ainda o gerenciamento das expectativas das Partes interessadas durante todo Ciclo de Análise de Negócio. <BR>
 Exemplos: <BR>
-- Após a identificação é feito a classificação das partes interessadas em uma matriz 2 x 2. Exemplo de classificação das partes interessadas:
+'- Após a identificação é feito a classificação das partes interessadas em uma matriz 2 x 2. Exemplo de classificação das partes interessadas:
 Apoiadores, Não Apoiadores, Detratores e  Neutros<BR>
-- A transformação de Não Apoiadores e Detratores em Apoiadores e/ou Neutros se dá pela influência e persuasão.<BR>
+'- A transformação de Não Apoiadores e Detratores em Apoiadores e/ou Neutros se dá pela influência e persuasão.<BR>
 Exemplo de ação: Apresentar os ganhos e/ou benefícios do da nova solução que será implementada.<BR>
 Dados:<BR>
 A troca de solução de CRM, pois o software atual dá conta apenas do CRM operacional, mas é pobre na visão analítica, para contornar esse problema os dados são exportados para uma ferramenta de BI (Business Intelligence) para elaboração de relatórios analíticos.<BR>
@@ -97,9 +98,9 @@ Passos 2 - Calcular o payback<BR>
 Passos 3 - Levando em consideração o ROI (TIR) avaliar se o projeto é economicamente viável. <BR>
 Executar o Passo 1, Passo 2 e Passo 3.<BR>
 <BR>
-<B>Observação:  Requer o uso do ChatGPT.o (Assinatura paga)</B><BR>
+<B><i>Observação:  Requer o uso do ChatGPT.o (Assinatura paga)</i></B><BR>
 <BR>
-<B>Técnica: Zero-Shot</B><BR>
+<B>Técnica: Zero-Shot (Sem exemplos)</B><BR>
 <BR>
 Prompt 12 – Fluxo de Caixa<BR>
 Contexto:<BR>
