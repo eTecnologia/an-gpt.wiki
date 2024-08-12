@@ -60,11 +60,11 @@ Exemplo de ação: Apresentar os ganhos e/ou benefícios do da nova solução qu
 Dados:<BR>
 A troca de solução de CRM, pois o software atual dá conta apenas do CRM operacional, mas é pobre na visão analítica, para contornar esse problema os dados são exportados para uma ferramenta de BI (Business Intelligence) para elaboração de relatórios analíticos.<BR>
 A exportação de dados e elaboração dos relatórios consome tempo e acaba aumentando os custos. 
-<partes-interessadas> <BR>
+"""Partes-interessadas<BR>
 Em alguns casos a confecção de relatórios chega a demorar mais de 14 dias, isso provoca insatisfação dos gestores das áreas de Vendas e Marketing com a situação atual,  eles são favoráveis a implementação da nova solução. Contudo, os gestores de Suprimentos e Novos Negócios são a favor da solução atual e são contra a mudança. O CEO  da empresa tem uma posição neutra.<BR>
-</partes-interessadas><BR>
+"""<BR>
 Instrução:<BR>
-Passo 1 - Fazer uma tabela alocando os gestores conforme descritos em <partes-interessadas> </partes-interessadas> <BR>
+Passo 1 - Fazer uma tabela alocando os gestores conforme descritos em """Partes-interessadas""" <BR>
 Passos 2 - Fazer um plano para influenciar e persuadir os gestores que são contrários a implantação da nova solução de CRM descrito o em <partes-interessadas> </partes-interessadas> <BR>
 Executar primeiro o passo 1 e depois o passo 2<BR>
 <BR>
