@@ -64,8 +64,9 @@ A exportação de dados e elaboração dos relatórios consome tempo e acaba aum
 Em alguns casos a confecção de relatórios chega a demorar mais de 14 dias, isso provoca insatisfação dos gestores das áreas de Vendas e Marketing com a situação atual,  eles são favoráveis a implementação da nova solução. Contudo, os gestores de Suprimentos e Novos Negócios são a favor da solução atual e são contra a mudança. O CEO  da empresa tem uma posição neutra.<BR>
 """<BR>
 Instrução:<BR>
+Pense passo a passo<BR>
 Passo 1 - Fazer uma tabela alocando os gestores conforme descritos em """Partes-interessadas""" <BR>
-Passos 2 - Fazer um plano para influenciar e persuadir os gestores que são contrários a implantação da nova solução de CRM descrito o em <partes-interessadas> </partes-interessadas> <BR>
+Passos 2 - Fazer um plano para influenciar e persuadir os gestores que são contrários a implantação da nova solução de CRM descrito o em """Partes-interessadas""" <BR>
 Executar primeiro o passo 1 e depois o passo 2<BR>
 <BR>
 Prompt 9 – Análise de Crédito (Contexto + Exemplo + Instrução)<BR>
@@ -80,6 +81,7 @@ Prompt 10 – Pizzaria (Contexto + Instruções + Passos)<BR>
 Contexto:<BR>
 Em uma pizzaria o lead time, o tempo médio de entrega de pedido é de 30 minutos. Cycle Time da preparação do pedido é de 15 minutos e de 15 minutos para entrega. Considerando que as entregas são feitas em um raio de até 3km da Pizzaria, existem três entregadores, em cada entrega é atendido até 3 pedidos por vez.<BR>
 Instruções:<BR>
+Pense passo a passo<BR>
 Passo 1: Elaborar 3 cenários para 6km, 5km, 4km, variando a quantidade de entregadores de 3 a 6 para cada cenário.<BR>
 Passo 2: Selecionar e apresentar o melhor cenário seguindo o critério: Menor lead time e menor quantidade de entregadores<BR>
 Faça primeiro o passo 1 e depois o passo 2.<BR>
@@ -92,6 +94,7 @@ A empresa X tem custo médio mensal de 84 mil reais com energia elétrica, o val
 Segunda a política de governança quando o orçamento de um projeto supera a 1 milhão de reais é necessário o desenvolvimento de Business Case (Caso de Negócio) para justificar o investimento e demonstrar quando será o ROI (Retorno sobre Investimento).
 <dados>.<BR>
 Instruções:<BR>
+Pense passo a passo<BR>
 Fazer o Business Case para justificar o investimento considerando as informações descritas em <dados></dados><BR>
 Passos 1 - Calcular a TIR (Taxa Interna de Retorno) e VPL (Valor Presente Líquido). A taxa de juros estimada é de 10% ao ano.<BR>
 Passos 2 - Calcular o payback<BR>
